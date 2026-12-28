@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-REV=cd959bae99ff4bed22bef2604f45241c09bbb8c8 # upstream v0.9.0
+REV=abbbdd18b31d80db7ced78bf03ee8814ba532f87 # post-v1.2.0 security snapshot
 SOURCE="$ROOT/.build/llama-source"
 PREFIX="$ROOT/.build/llama-install"
 if [[ ! -d "$SOURCE/.git" ]]; then

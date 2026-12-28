@@ -12,8 +12,8 @@ class Llmrunner < Formula
   depends_on macos: :sonoma
 
   resource "llama" do
-    url "https://github.com/ggml-org/llama.cpp/archive/cd959bae99ff4bed22bef2604f45241c09bbb8c8.tar.gz"
-    sha256 "fbe74146a3cdc00f706773eb233bc4aedb7d8c3c7e2122440e492a99c1ec5a76"
+    url "https://github.com/ggml-org/llama.cpp/archive/abbbdd18b31d80db7ced78bf03ee8814ba532f87.tar.gz"
+    sha256 "a2b593e0892db06b742cc9ac0c047425ff8c72329362c29ed43a21a61021e15b"
   end
 
   def install

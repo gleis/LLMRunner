@@ -282,7 +282,7 @@ MIT. See [LICENSE](LICENSE).
 
 ## Reproducible native dependency
 
-Install CMake and pkg-config, then run `scripts/bootstrap-llama.sh`. It builds llama.cpp v0.9.0 at commit `cd959bae99ff4bed22bef2604f45241c09bbb8c8`, including its matching ggml libraries, for macOS 14+. Build/test with `PKG_CONFIG_PATH="$PWD/.build/llama-install/lib/pkgconfig" swift test`. `scripts/package-macos.sh` packages the pinned libraries and server; it no longer installs or bundles an unpinned Homebrew llama.cpp. The source commit had no OSV matches on 2026-11-06; rerun dependency checks before future releases.
+Install CMake and pkg-config, then run `scripts/bootstrap-llama.sh`. It builds the post-v1.2.0 llama.cpp security snapshot at commit `abbbdd18b31d80db7ced78bf03ee8814ba532f87`, including its matching ggml libraries, for macOS 14+. Build/test with `PKG_CONFIG_PATH="$PWD/.build/llama-install/lib/pkgconfig" swift test`. `scripts/package-macos.sh` packages the pinned libraries and server; it no longer installs or bundles an unpinned Homebrew llama.cpp. The audit script checks the pinned commit against OSV before building.
 
 The Codex Run action uses `script/build_and_run.sh`. `--build-only` verifies a build without launching the service. Source builds discover headers/libraries through pkg-config. `LLMRUNNER_LIBRARY_PATH` overrides the runtime library directory for custom builds.
 
