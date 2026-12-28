@@ -1,9 +1,10 @@
 class Llmrunner < Formula
   desc "Local OpenAI-compatible GGUF model server for macOS"
   homepage "https://github.com/gleis/LLMRunner"
-  url "https://github.com/gleis/LLMRunner/archive/920773828e0d0d68f7d42c7a4f020b91199bf24a.tar.gz"
+  url "https://github.com/gleis/LLMRunner/archive/1ac5eadf2fbc67dbfc35ea5da2975483b66077b2.tar.gz"
   version "0.1.0"
-  sha256 "b0bd8e8350f9ad04e5a5b073cd605994ab94a28c74b0d5f5b06108152f47bfc5"
+  revision 1
+  sha256 "f1dd91e26dd35d1036de0303f64ac6d805cec531920a5105b596e29a3737e167"
   license "MIT"
 
   depends_on "cmake" => :build
