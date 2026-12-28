@@ -21,7 +21,12 @@ jobs:
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
-      - run: brew install cmake pkg-config
+      # Both hosted images include these tools. Avoid Homebrew auto-updates
+      # and source builds before the actual native build can start.
+      - name: Check native build tools
+        run: |
+          cmake --version
+          pkg-config --version
       - run: python3 scripts/audit-llama.py
       - name: Build pinned llama.cpp
         run: scripts/bootstrap-llama.sh
